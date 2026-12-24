@@ -1,0 +1,31 @@
+# JJ INSTITUTE ANNOUNCEMENTS
+# Write one announcement on each line, then commit this file. The website updates by itself.
+#
+#   Text of the announcement | page to open | until 24 Dec 2026
+#   > More details, shown on the Updates page
+#
+# The page and the "until" date are optional. After the until date the announcement disappears.
+# Pages: enroll.html  contact.html  courses.html  updates.html  faq.html
+# {next friday} becomes the date of the coming Friday. Any day works, for example {next monday}.
+# To skip a holiday, remove the # from the line below and change the dates.
+# skip: 25 Dec 2026, 1 Jan 2027
+
+Next batch starts {next friday} | contact.html#inquiry
+> Finalize your registration and collect your course materials from the office.
+
+Aksharabhyas, Bala Bodhini and Parichaya exam results announced | updates.html#results
+
+Lower exam results announced | updates.html#results
+
+Admissions open for Lower exams | enroll.html
+> Exam entries for the coming semester are open.
+
+Admissions open for Higher exams | enroll.html
+> Exam entries for the coming semester are open.
+
+Hindi B.A. coaching admissions in progress | contact.html#inquiry
+> Led by distinguished linguistic scholars. Morning and evening batches, limited seats.
+
+Last dates to pay Parichaya exam fees: 25 May and 25 November | updates.html#dates
+
+Last dates to pay Lower exam fees: 25 June and 24 December | updates.html#dates
