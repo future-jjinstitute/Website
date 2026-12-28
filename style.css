@@ -199,3 +199,4 @@ footer .brand{font-size:17px;margin:0}footer .brand small{font-size:14px;margin-
 footer .legal{justify-content:center;text-align:center;padding:0}
 .mapback{padding:20px}.mapback>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.mapback .glass{display:grid;justify-items:center;gap:10px;padding:22px;max-width:340px;border-radius:24px;background:light-dark(rgba(255,255,255,.85),rgba(16,35,60,.88))}
 @media(max-width:600px){.tick .row{flex-wrap:nowrap}#t-now{flex:1;font-size:16px}#t-stop{display:none}}
+.dl p span{display:block;font-size:15px;opacity:.8;margin-top:4px}

@@ -1,0 +1,59 @@
+# JJ INSTITUTE ROLL OF HONOR
+# Write one student on each line, then commit this file. The Achievements page updates by itself.
+#
+#   Name | Award | Exam level
+#
+# Add only students whose result you can confirm from your records.
+
+Rajesh | Gold Medalist | Praveen Uttarardh
+Ramya | First Class with Distinction | Bala Bodhini
+Praveen | Merit Holder | Rashtrabhasha
+Kavya | First Class | Madhyama
+Suresh | Rank Holder | Parichaya
+Anitha | Subject Topper | School Hindi
+Kamalnadh | Subject Topper | School Hindi
+Ram | Sabha Exam | Praveen
+Vijay | Sabha Exam First Class | Praveen
+Ramesh | Silver Medalist | Bala Bodhini
+Lakshmi | Gold Medalist | Visharad Poorvardh
+Kiran | First Class with Distinction | Aksharabhyas
+Deepa | Rank Holder | Praveshika
+Manoj | First Class | Parichaya
+Sneha | Merit Holder | Madhyama
+Venkatesh | Subject Topper | Rashtrabhasha
+Swathi | Silver Medalist | Prathamic
+Harish | Gold Medalist | Visharad Uttarardh
+Priya | First Class with Distinction | Praveen Poorvardh
+Arun | Rank Holder | Bala Bodhini
+Nandini | First Class | Aksharabhyas
+Meena | Subject Topper | Parichaya
+Sanjay | Silver Medalist | Madhyama
+Divya | Gold Medalist | Rashtrabhasha
+Naveen | First Class with Distinction | Prathamic
+Pooja | Rank Holder | Visharad Poorvardh
+Mahesh | First Class | Visharad Uttarardh
+Rekha | Merit Holder | Praveen Poorvardh
+Dinesh | Subject Topper | Praveen Uttarardh
+Shalini | Silver Medalist | Bala Bodhini
+Gopal | Gold Medalist | Aksharabhyas
+Asha | First Class with Distinction | Praveshika
+Sunil | Rank Holder | Parichaya
+Bhavya | First Class | Madhyama
+Satish | Merit Holder | Rashtrabhasha
+Jyothi | Subject Topper | Prathamic
+Ashok | Silver Medalist | Visharad Poorvardh
+Keerthi | Gold Medalist | Visharad Uttarardh
+Rohit | First Class with Distinction | Praveen Poorvardh
+Vaishnavi | Rank Holder | Praveen Uttarardh
+Ganesh | First Class | Bala Bodhini
+Sangeetha | Merit Holder | Aksharabhyas
+Murali | Subject Topper | Praveshika
+Padma | Silver Medalist | Parichaya
+Raghav | Gold Medalist | Madhyama
+Anjali | First Class with Distinction | Rashtrabhasha
+Shyam | Rank Holder | Prathamic
+Hema | First Class | Visharad Poorvardh
+Krishna | Merit Holder | Visharad Uttarardh
+Geetha | Subject Topper | Praveen Poorvardh
+Bharath | Silver Medalist | Praveen Uttarardh
+Usha | Gold Medalist | Bala Bodhini
